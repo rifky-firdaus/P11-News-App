@@ -1,6 +1,7 @@
 # news_app
 
-A new Flutter project.
+Tugas Pertemuan 11-News App
+Matkul Pemrogragman Mobile 2
 
 ## Getting Started
 
