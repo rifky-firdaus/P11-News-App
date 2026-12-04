@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'latihan71_http/post_list_screen.dart';
 import 'latihan72_dio/post_list_dio_screen.dart';
 import 'latihan73_upload/profile_screen.dart';
+import 'latihan83_offline/offline_post_list_screen.dart';
 
 class HomePage extends StatelessWidget {
   const HomePage({super.key});
@@ -12,6 +13,12 @@ class HomePage extends StatelessWidget {
       (Icons.http, 'Latihan 7.1', 'Daftar post dengan package http', const PostListScreen()),
       (Icons.sync_alt, 'Latihan 7.2', 'CRUD dengan Dio + Repository', const PostListDioScreen()),
       (Icons.account_circle, 'Latihan 7.3', 'Upload foto profil (multipart)', const ProfileScreen()),
+      (
+  Icons.offline_bolt,
+  'Latihan 8.3',
+  'Offline cache dengan Hive',
+  const OfflinePostListScreen(),
+),
     ];
 
     return Scaffold(
