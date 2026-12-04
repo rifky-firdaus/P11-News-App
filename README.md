@@ -1,7 +1,9 @@
 # news_app
 
-Tugas Pertemuan 11-News App
+Tugas Pertemuan 11-12 News App
 Matkul Pemrogragman Mobile 2
+Rifky Firdaus
+24011130525
 
 ## Getting Started
 
